@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files — too large for git, and IMD contains no personal data
+# but it's 5MB and freely available from gov.uk so no need to commit it
+data/imd/
+
+# macOS
+.DS_Store
+
+# If you ever add a .env file for config
+.env
